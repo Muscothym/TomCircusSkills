@@ -1,0 +1,13 @@
+{
+  "pages": [
+    {
+      "id": "home",
+      "fields": [
+        "heroTitle",
+        "heroSubtitle",
+        "featureHighlights",
+        "ctaText"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "companyName": "Acme Solutions",
+  "tagline": "Engineering a Smarter Future",
+  "primaryColor": "#0047AB",
+  "secondaryColor": "#34B1F8",
+  "accentColor": "#FFD400",
+  "logo": "/src/assets/logo-placeholder.png",
+  "fontHeadings": "Montserrat",
+  "fontBody": "Open Sans"
+}
